@@ -1,7 +1,8 @@
 import React from 'react'
+import logo from "../../assets/logo.svg";
 import { Link } from 'react-router-dom';
 
-const hero = () => {
+const Hero = () => {
 
     const [menuOpen, setMenuOpen] = React.useState(false);
 
@@ -19,7 +20,7 @@ const hero = () => {
                 {/* Navbar */}
                 <nav className="z-50 flex items-center justify-between w-full py-4 px-6 md:px-16 lg:px-24 xl:px-40 text-sm">
                     <a href="/">
-                      <img src="./src/assets/logo.svg" alt="logo" className='h-11 w-auto' /> 
+                      <img src={logo} alt="logo" className='h-11 w-auto' /> 
                     </a>
 
                     <div className="hidden md:flex items-center gap-8 transition duration-500 text-slate-800">
@@ -126,4 +127,4 @@ const hero = () => {
   );
 }
 
-export default hero;
+export default Hero;
